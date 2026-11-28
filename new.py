@@ -1,0 +1,5 @@
+school_distance = input("enter the distance from school" )
+home_distance = input("enter distance from home" )
+int(home_distance)
+distance= 2000- int(home_distance)
+print(distance)

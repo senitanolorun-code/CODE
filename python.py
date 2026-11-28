@@ -1,0 +1,5 @@
+Number_A = float(input("enter the first number: "))
+Number_B = float(input("enter the second number: "))
+Number_C = float(input("enter the third number: "))
+summation = (Number_A)+(Number_B)-(Number_C)
+print(summation) 
